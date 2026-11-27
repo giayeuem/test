@@ -26,7 +26,7 @@ local _SRC = {
     ["ChangeBestGear"]                 = true,
     ["V3 Door Distance"]               = 50,
     ["FM_API"]                         = "", -- trống = dùng Full Moon feed của coordinator
-    ["API Base URL"]                   = "http://gamma.pikamc.vn:25632",
+    ["API Base URL"]                   = "https://giaapi.sotarstudio.online",
     ["V3 Countdown"]                   = 6,
     ["V3 File Poll"]                   = 0.10,
     ["V3 Ready Freshness"]             = 2.0,
